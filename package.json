@@ -1,0 +1,17 @@
+{
+  "name": "render-proxy",
+  "version": "1.0.0",
+  "description": "Simple express-based web proxy (DuckDuckGo search + resource rewriting)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "16.x"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cheerio": "^1.0.0-rc.12",
+    "morgan": "^1.10.0"
+  }
+}
